@@ -8,7 +8,10 @@ export function SkillsMarquee() {
         {[...Array(2)].map((_, i) => (
           <div key={i} className='flex gap-8 shrink-0'>
             {skills.map((s) => (
-              <span key={`${i}-${s}`} className='inline-flex items-center gap-8'>
+              <span
+                key={`${i}-${s}`}
+                className='inline-flex items-center gap-8'
+              >
                 {s}
                 <Star className='w-5 h-5 fill-yellow-300 text-yellow-300' />
               </span>
