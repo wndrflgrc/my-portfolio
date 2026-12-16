@@ -4,9 +4,9 @@ import { skills } from './data';
 export function SkillsMarquee() {
   return (
     <section className='relative py-6 border-y-2 border-dashed border-neutral-400/30 bg-violet-600 text-white overflow-hidden -rotate-1'>
-      <div className='flex gap-8 whitespace-nowrap animate-[scroll_30s_linear_infinite] text-2xl font-black uppercase tracking-tight'>
+      <div className='flex w-max animate-[scroll_25s_linear_infinite] gap-8 whitespace-nowrap text-2xl font-black uppercase tracking-tight'>
         {[...Array(2)].map((_, i) => (
-          <div key={i} className='flex gap-8 shrink-0'>
+          <div key={i} className='flex shrink-0 gap-8'>
             {skills.map((s) => (
               <span
                 key={`${i}-${s}`}

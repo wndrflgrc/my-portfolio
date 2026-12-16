@@ -20,12 +20,12 @@ export function AboutSection() {
         className='relative rounded-3xl border-2 border-neutral-900 dark:border-neutral-100 bg-white dark:bg-neutral-900 p-6 sm:p-8 shadow-[6px_6px_0_0_#7c3aed]'
       >
         <p className='text-[15px] sm:text-base leading-[1.85] text-neutral-700 dark:text-neutral-300'>
-          I&apos;m a frontend engineer with <Highlight>over 2 years</Highlight>{' '}
-          of experience building <Highlight>polished, reliable</Highlight> web
-          products. I like{' '}
+          I&apos;m a software engineer with <Highlight>over 2 years</Highlight>{' '}
+          of experience building and testing{' '}
+          <Highlight>polished, reliable</Highlight> web products. I like{' '}
           <Highlight>owning the work from requirements to release</Highlight>: I
-          work closely with managers and designers, and I don&apos;t call
-          something done until it&apos;s tested and running smoothly in
+          work closely with QA analyst, managers and designers, and I don&apos;t
+          call something done until it&apos;s tested and running smoothly in
           production. I&apos;m comfortable in{' '}
           <Highlight>multinational teams</Highlight>, I keep my documentation
           clear, and I stay steady through change. When our whole IT team moved
