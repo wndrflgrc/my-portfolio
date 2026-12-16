@@ -13,7 +13,7 @@ export function Navbar() {
           className='group inline-flex items-center gap-2 text-xs font-bold uppercase tracking-widest hover:text-violet-600 transition-colors'
         >
           <span className='inline-block w-2 h-2 rounded-full bg-violet-500 group-hover:animate-ping' />
-          Val · frontend dev
+          Val · Software Engineer
         </Link>
         <div className='flex items-center gap-2'>
           <span className='hidden sm:inline-flex items-center gap-1 text-[10px] font-bold uppercase tracking-widest text-neutral-500'>

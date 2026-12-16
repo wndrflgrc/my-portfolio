@@ -1,21 +1,3 @@
-// export const skills = [
-//   'React',
-//   'Next.js',
-//   'Remix',
-//   'TypeScript',
-//   'Tailwind',
-//   'Playwright',
-//   'Jest',
-//   'Docker',
-//   'AWS EC2',
-//   'AWS Lambda',
-//   'Kibana',
-//   'ELK Stack',
-//   'REST APIs',
-//   'GitHub Copilot',
-//   'SEO',
-// ];
-
 export const skills = [
   // Frontend
   'React',
@@ -96,20 +78,6 @@ export const experience: readonly IExperience[] = [
     ],
   },
 ] as const satisfies readonly IExperience[];
-
-// export const experience = {
-//   title: 'Frontend Developer',
-//   company: 'DW Group',
-//   period: 'Jun 2024 — Present',
-//   emoji: '🛠️',
-//   highlights: [
-//     'Shipped React / Next.js apps with Tailwind for internal + customer-facing platforms',
-//     'Wrote end-to-end + unit tests with Playwright and Jest',
-//     'Deployed and debugged on AWS EC2 + Lambda, containerised with Docker',
-//     'Built dashboards on top of Elasticsearch / Kibana (ELK)',
-//     'Used Copilot to move faster — still own every line that ships',
-//   ],
-// };
 
 export const funFacts = [
   { emoji: '☕', text: 'Runs on coffee and curiosity' },
