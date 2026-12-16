@@ -58,12 +58,26 @@ export function HeroSection() {
           transition={{ duration: 0.5, delay: 0.35 }}
           className='mt-3 max-w-xl text-base sm:text-lg text-neutral-600 dark:text-neutral-400'
         >
-          Front-end developer who turns coffee into{' '}
+          Software Engineer and QA automation engineer who turns coffee into{' '}
           <span className='font-mono text-violet-600 dark:text-violet-400'>
             &lt;pixels /&gt;
+          </span>{' '}
+          and{' '}
+          <span className='font-mono text-violet-600 dark:text-violet-400'>
+            &lt;tests /&gt;
           </span>
-          . I build fast, friendly web apps with React, Next.js and a healthy
-          obsession for the small details.
+          . I build fast, friendly web apps with React and Next.js, then break
+          them on purpose with Playwright and Jest so your users never do.
+        </motion.p>
+
+        <motion.p
+          initial={{ opacity: 0 }}
+          animate={{ opacity: 1 }}
+          transition={{ duration: 0.5, delay: 0.45 }}
+          className='mt-3 max-w-xl text-base sm:text-lg text-neutral-600 dark:text-neutral-400'
+        >
+          I care about the small details, and I automate the boring checks so
+          bugs get caught before they ship.
         </motion.p>
 
         {/* chips */}
